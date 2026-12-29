@@ -21,6 +21,33 @@ Cada ramo possui resoluções próprias que detalham o divisor, os percentuais d
 
 * **Base de cálculo**: É a remuneração mensal do servidor (vencimento básico + vantagens permanentes, incluindo função comissionada ou cargo em comissão, se houver), excluindo-se o adicional de férias, a gratificação natalina (13º) e parcelas indenizatórias. [1] (https://atos.cnj.jus.br/atos/detalhar/467), [2] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho)  
 * **Divisor mensal**: A jurisprudência consolidada (como o Tema 69 da TNU/CJF) adota o divisor 200 para a jornada padrão de 40 horas semanais. Em alguns tribunais com jornada regulamentada de 7 horas diárias (35 semanais), aplica-se o divisor 175 para servidores sem função comissionada. [1] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho), [2] (https://atos.cnj.jus.br/atos/detalhar/467), [3] (http://justicafederal.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-69)  
-* **Percentuais de acréscimo**: Aplica-se 50% sobre o valor da hora normal para trabalho em dias úteis, sábados e pontos facultativos, e 100% para domingos, feriados e dias de recesso forense previstos em lei. [1] (https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/Int_119_2026_CNJ.pdf), [2] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho)
+* **Percentuais de acréscimo**: Aplica-se 50% sobre o valor da hora normal para trabalho em dias úteis, sábados e pontos facultativos, e 100% para domingos, feriados e dias de recesso forense previstos em lei. [1] (https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/Int_119_2026_CNJ.pdf), [2] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho)  
 
-Para eu detalhar as regras exatas de divisor, teto mensal e banco de horas, informe qual é o ramo do Poder Judiciário (Justiça Federal, do Trabalho, Eleitoral ou Tribunais Superiores) ou o tribunal específico de interesse.
+Não existe um aplicativo único e nacional gerido pelo CNJ para todo o Poder Judiciário; cada ramo da Justiça ou tribunal utiliza módulos internos próprios integrados aos seus sistemas de Gestão de Pessoas (RH) e Folha de Pagamento.
+Nas bases de conhecimento e normativos dos tribunais federais, os principais sistemas oficiais identificados são:
+
+1. Justiça do Trabalho (Nacional)
+
+* **SIGEP-JT (Módulo Frequência)**: É o sistema oficial unificado dos Tribunais Regionais do Trabalho. Possui um submódulo específico de Autorização e Cálculo de Serviço Extraordinário.  
+
+* **Funcionalidades**: Controla a autorização prévia das chefias, apura saldos diários pelo ponto eletrônico, aplica automaticamente os percentuais (50% ou 100%) ou converte em banco de horas, e envia os valores fechados diretamente para a Folha de Pagamento.  
+
+**Nota**: O aplicativo móvel "**JT SIGEP**" serve apenas para consultas de contracheque e férias, não realizando gestão de horas extras. [1] (https://www.csjt.jus.br/documents/955023/12078219/SIGEP+-+M%C3%B3dulo+Frequ%C3%AAncia.pdf/d106fcd3-26e0-ce89-f283-60f234b83294?t=1704823508741), [2] (https://apps.apple.com/br/app/jt-sigep/id1244171792), [3] (https://play.google.com/store/apps/details?id=br.jus.trt5.trt5corporativo&hl=pt), [4] (https://www.trt4.jus.br/portais/media/319793/SIGEP%20-%20v2019.08.pdf)
+
+2. Justiça Eleitoral (TSE e TREs)
+
+Devido à alta demanda em anos de eleição, a Justiça Eleitoral mantém sistemas dedicados exclusivamente ao planejamento e cálculo de horas extras:  
+
+* **SAEX (Sistema de Administração de Serviço Extraordinário)**: Utilizado no Tribunal Superior Eleitoral (TSE) para solicitação, planejamento e controle de cotas de horas extras, conforme regulamentado pela Portaria TSE nº 552/2025.  
+
+* **GSE (Gestão de Serviço Extraordinário)**: Sistema adotado por Tribunais Regionais Eleitorais (como o TRE-AP) para planejamento mensal prévio e envio para autorização da Diretoria-Geral.  
+
+* **Sistemas de Frequência Eletrônica (ex: SGRH / Ponto Biométrico)**: Fazem o batimento automático entre as horas autorizadas no SAEX/GSE e o registro biométrico, descontando intervalos obrigatórios e apurando o saldo para pecúnia ou banco de horas. [1] (https://www.tre-ap.jus.br/legislacao/compilada/instrucao-normativa/2024/instrucao-normativa-no-4-de-26-de-marco-de-2024), [2] (https://www.tse.jus.br/legislacao/compilada/prt/2025/portaria-no-552-de-2-de-dezembro-de-2025), [3] (https://www.tse.jus.br/legislacao/compilada/prt/2026/portaria-no-380-de-26-de-junho-de-2026)
+
+3. Justiça Federal e Tribunais Superiores (TRF, STJ, STF)
+
+* **Sistemas Integrados de RH (ex: SARH / SGRH / Mentorh)**: Nos Tribunais Regionais Federais (como no TRF-1) e tribunais superiores, o cálculo é feito dentro dos módulos web de Controle Eletrônico de Frequência. [1] (https://www.trf1.jus.br/trf1/avisos/resolucao-regulamenta-o-expediente-e-a-jornada-de-trabalho-do-trf-1a-regiao)
+
+* **Fluxo via SEI**: Como não há um app aberto ao público, a solicitação costuma tramitar em processo administrativo no SEI (Sistema Eletrônico de Informações) e o lançamento/cálculo ocorre na intranet do órgão, integrado à folha de pagamento. [1] (https://www.tse.jus.br/legislacao/compilada/prt/2026/portaria-no-380-de-26-de-junho-de-2026), [2] (https://www.csjt.jus.br/documents/955023/12078219/SIGEP+-+M%C3%B3dulo+Frequ%C3%AAncia.pdf/d106fcd3-26e0-ce89-f283-60f234b83294?t=1704823508741)
+
+
