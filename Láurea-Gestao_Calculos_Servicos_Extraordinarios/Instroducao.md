@@ -1,11 +1,12 @@
-#  Láurea - Gestão de Serviços Extraordinários
+#  Láurea - Gestão dos Serviços Extraordinários
 
-## Gestão e Cálculos dos Serviços Extraordinários
+O Tribunal dando continuidade a construção de seus processos controle, buscará implantar o modelo de Gestão do cumprimento de Horas Extraordinárias na prestação dos serviços executados pelos serventuários da Justiça Eleitoral Acreana.
 
-A partir do levantamento das diretrizes normativas e operacionais da gestão da jornada de trabalho, a equipe técnica de TIC buscará criar um software que possibilitará a **Gestão dos Cálculos e a gestão de horas extras (serviço extraordinário)** para os servidores do Poder Judiciário da União regidos principalmente pela Lei nº 8.112/1990 (arts. 73 e 74) e pela Resolução CNJ nº 88/2009, complementadas por normativos dos conselhos superiores de cada ramo da Justiça. [1] (https://www.tst.jus.br/clep/legislacao-por-temas/servico-extraordinario-hora-extra)
+## Gestão dos Serviços Extraordinários
 
+A partir do levantamento das diretrizes e normativos que regem a jornada de trabalho do servidor público federal, a equipe técnica de TIC buscará criar o software **Láurea - Gestão dos Serviços Extraordinários, através dos controles de horas extras** cumpridas por servidores durante o cumprimento regular de suas atribuições, atentando-se principalmente pela Lei nº 8.112/1990 (arts. 73 e 74) e pela Resolução CNJ nº 88/2009, complementadas por normativos dos conselhos superiores de cada ramo da Justiça. [1] (https://www.tst.jus.br/clep/legislacao-por-temas/servico-extraordinario-hora-extra)
 
-O aplicativo possibilitará o controle de frequência e a prestação de serviços extraordinários no âmbito da Justiça Eleitoral do Acre, onde os normativos que detalham os limites diários e semanais de labor, as regras para a compensação de horários e a formação de bancos de horas, além de preverem exceções para plantões e escalas especiais. Paralelamente, apresentarão parâmetros conceituais e visuais para o desenvolvimento de software institucional voltado à valorização dos servidores.
+O aplicativo atuará sob o controle da frequência e a prestação de serviços extraordinários no âmbito da Justiça Eleitoral do Acre, detalhando os limites diários e semanais de labor, as regras para a compensação de horários e a formação de bancos de horas, além de preverem exceções para plantões e escalas especiais.
 
 1. Legislação Base e Normas Gerais
 
@@ -28,8 +29,9 @@ Cada ramo possui resoluções próprias que detalham o divisor, os percentuais d
 * **Divisor mensal**: A jurisprudência consolidada (como o Tema 69 da TNU/CJF) adota o divisor 200 para a jornada padrão de 40 horas semanais. Em alguns tribunais com jornada regulamentada de 7 horas diárias (35 semanais), aplica-se o divisor 175 para servidores sem função comissionada. [1] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho), [2] (https://atos.cnj.jus.br/atos/detalhar/467), [3] (http://justicafederal.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/temas-representativos/tema-69)  
 * **Percentuais de acréscimo**: Aplica-se 50% sobre o valor da hora normal para trabalho em dias úteis, sábados e pontos facultativos, e 100% para domingos, feriados e dias de recesso forense previstos em lei. [1] (https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/Int_119_2026_CNJ.pdf), [2] (https://www.trt5.jus.br/noticias/csjt-aprova-resolucao-sobre-horas-extras-justica-trabalho).  
 
-Não existe um aplicativo único e nacional gerido pelo CNJ para todo o Poder Judiciário; cada ramo da Justiça ou tribunal utiliza módulos internos próprios integrados aos seus sistemas de Gestão de Pessoas (RH) e Folha de Pagamento.
-Nas bases de conhecimento e normativos dos tribunais federais, os principais sistemas oficiais identificados são:
+Não existe um aplicativo único e nacional gerido pelo CNJ para todo o Poder Judiciário; cada ramo da Justiça ou tribunal utiliza módulos internos próprios integrados aos seus sistemas de Gestão de Pessoas (RH) e Folha de Pagamento.  
+
+Nas bases de conhecimento e normativos dos tribunais federais, os principais sistemas oficiais identificados foram:
 
 3.1. Justiça do Trabalho (Nacional)
 
@@ -62,123 +64,838 @@ Devido à alta demanda em anos de eleição, a Justiça Eleitoral mantém sistem
 ## Colometria e diretrizes tipográficas, paletas de cores institucionais e estruturas de governança de TI. 
 
 
-**Manual de Identidade Visual**: manual que estabelece as diretrizes fundamentais para a identidade visual do aplicativo
 
-1. **Logomarca Principal e Simbolismo**:  
-A logomarca Lárea deve equilibrar ...  
+Histórico processual de origem no SEI, que disciplina o uso de sistema automatizado para gestão dos serviços extraordinário
 
-* **Símbolo**: Deve ser construído em estilo flat ou semi-flat, utilizando linhas limpas que formem uma metáfora visual de organização e equilíbrio. Recomenda-se a estilização de elementos arquitetônicos da Justiça Eleitoral estilizada em traços contemporâneos, enfatizando proporções equilibradas para transmitir estabilidade.
-Tipografia do Nome: O nome "SOLENE" deve ser apresentado em caixa alta ou alta/baixa com espaçamento (kerning) generoso, sugerindo autoridade e clareza.
-Equilíbrio Visual: A marca deve possuir uma base visual sólida, evitando ornamentos excessivos, focando em formas geométricas que facilitem a aplicação em diversos materiais institucionais.
-2. Ícone da Aplicação
-O ícone é a assinatura sintética do sistema, otimizado para reconhecimento imediato em interfaces digitais e dispositivos móveis.
-Simplificação Radical: O ícone deve isolar o elemento simbólico principal da logomarca, garantindo legibilidade em tamanhos reduzidos (16px a 128px).
-Adaptabilidade de Fundo: Devem ser previstas variações para "Modo Escuro" (Dark Mode) e fundos claros, mantendo o contraste sem sacrificar a integridade do símbolo.
-Restrições de Design: Proibido o uso de sombras complexas, gradientes de alta saturação ou detalhes filigranados que desapareçam em resoluções de baixa densidade.
-3. Paleta de Cores
-A paleta de cores resolve a dualidade entre a identidade das autoridades e as necessidades funcionais de alerta da interface, conforme os requisitos da Ata de Levantamento.
-Categoria
-Uso Pretendido
-Significado Institucional
-Sugestão HEX
-Vinho Institucional
-Identificação de Desembargadores e alta cúpula.
-Cor das vestes talares; dignidade e autoridade máxima.
-#800020
-Cinza Executivo
-Fundo de UI, menus e autoridades já anunciadas.
-Neutralidade, modernidade e conclusão de etapa.
-#F2F2F2 / #4A4A4A
-Bege Sofisticado
-Áreas de respiro, painéis e fundos institucionais.
-Sobriedade, equilíbrio e elegância clássica.
-#E5D3B3
-Vermelho Alerta
-Status "Pendente" na Nominata e Alertas Visite.
-Atenção imediata; funcionalidade de segurança e urgência.
-#E30613
-Cores de Setor
-Verde, Azul e Amarelo (Categorias Institucionais).
-Organização por grupos e fluxos de recepção no plenário.
-Variados (Saturados)
-4. Tipografia Recomendada
-A hierarquia tipográfica reforça a transição entre o documento oficial (tradição) e a tela (modernidade).
-Títulos e Identidade (Serifada): Recomenda-se o uso de fontes como Cinzel ou Playfair Display. Estas fontes evocam a tipografia lapidar (gravada em pedra), transmitindo solidez, confiabilidade e a autoridade inerente aos atos oficiais.
-Corpo de Texto e Interface (Sans-Serif): Para a interface (labels, botões e dados), recomenda-se Montserrat ou Roboto. A ausência de serifa prioriza a limpeza visual e a legibilidade em dispositivos móveis durante o credenciamento sob pressão operacional.
-5. Iconografia das Funcionalidades
-Os ícones devem ser intuitivos e respeitar a simbologia institucional do TRE-AC.
-Convites: Representação de envelope com sinal de transmissão, indicando o fluxo de envio eletrônico do sistema.
-Nominatas (RF018/RF019): Ícone de lista estruturada com um marcador dinâmico que mude de cor entre Cinza (Anunciado) e Vermelho Alerta (Pendente).
-Assentos (Setores): Representação do mapeamento do plenário, destacando a Mesa de Honra (conforme RF021).
-Credenciamento: Metáfora de check-in integrando um elemento de QR Code e crachá.
-Diplomação: Representação oficial baseada na Resolução TSE nº 23.677/2021, incorporando o motivo do Selo Nacional ou Brasão da República, diferenciando-o de certificados acadêmicos.
-6. Elementos Visuais e Brasilidade Sutil
-A aplicação de texturas e imagens deve seguir o critério de sofisticação institucional, evitando clichês.
-Padrões e Texturas: Utilizar grafismos inspirados em azulejaria ou padrões indígenas como marcas d'água de baixa opacidade (3% a 5%) em fundos de tela. Estes elementos devem ser quase imperceptíveis, servindo apenas para dar profundidade à interface.
-Uso de Imagens: Priorizar fotografias da sede do TRE-AC, especificamente marcos como a Alameda Ministro Miguel Ferrante. As imagens devem passar por filtros de dessaturação ou tons de sépia suave para manter o foco no conteúdo do sistema.
-7. Diretrizes de Interface e UX (User Experience)
-O design de interface do SOLENE deve ser uma ferramenta de suporte crítico para o operador em eventos de alta complexidade.
-Mandamentos de Design de Interface
-Prioridade de Segurança (Integração Visite): Ao detectar uma restrição de acesso no sistema Visite durante o check-in (RF013), a interface deve apresentar um padrão de alerta de alto contraste, visível para o operador, mas discreto para o convidado.
-Lógica de Nominata Incremental: A UI deve separar claramente as autoridades presentes em dois blocos: "Para Anunciar" (destaque visual) e "Anunciados" (visual neutro), atualizando em tempo real conforme novos participantes chegam.
-Agilidade no Credenciamento: O campo de busca (CPF/Nome) deve ser o elemento central da tela de recepção, com suporte para leitura de QR Code em milissegundos.
-Simplicidade Pragmática: Reduzir cliques no fluxo de "Inclusão Emergencial" (RF012), garantindo que o cerimonialista não perca o tempo do protocolo.
-Responsividade Crítica: A interface de consulta de assentos deve ser otimizada para tablets, auxiliando as equipes de apoio na condução de autoridades pelo plenário.
-Manual de Identidade Visual: Iconografia Completa do Sistema SOLENE
-1. Fundamentos e Filosofia de Design
-O sistema SOLENE (Gestão de Cerimonial) transcende a funcionalidade utilitária para consolidar-se como o eixo de modernização dos atos protocolares do Tribunal Regional Eleitoral do Acre (TRE-AC). A iconografia proposta não é um adorno, mas uma infraestrutura semiótica projetada para refletir a legitimidade democrática e a excelência administrativa. A filosofia de design fundamenta-se no minimalismo semi-flat , onde a simplicidade das linhas reduz a carga cognitiva sem sacrificar a solenidade. O projeto incorpora a "Brasilidade Sutil" através de motivos inspirados na "Ágora" (a praça de diálogo democrático) e na estilização do "S" de Solene em linhas que evocam a elegância orgânica de tulipas e lírios, mesclando a rigidez institucional com a fluidez da natureza amazônica.A estética visual adota uma grade de precisão ( pixel-perfect grid ) que equilibra o tradicional e o moderno. Ao utilizar padrões geométricos inspirados em grafismos indígenas e azulejos coloniais como texturas de fundo ( layers de suporte), o sistema comunica uma identidade que é, simultaneamente, regional e universal. Esta abordagem garante que a eficiência digital do ecossistema Crepúsculo não apague a liturgia exigida pelos atos de posse e diplomação.A relevância estratégica ("E daí?"): A clareza visual é o primeiro degrau da segurança operacional. Ao estabilizar um sistema iconográfico que harmoniza a seriedade do Tribunal com a agilidade digital, o SOLENE mitiga erros de protocolo e fortalece a percepção de transparência e governança, assegurando que a tecnologia dignifique, em vez de simplificar, o rito institucional.
-2. Ecossistema Cromático e Semântica Visual
-A cor no SOLENE é tratada como um dado técnico. A arquitetura cromática foi desenhada para garantir acessibilidade e identificação instantânea sob condições de alta pressão.
-Hierarquia de Aplicação (Ratios de Escalonamento)
-Para evitar o excesso visual e manter a sobriedade, recomenda-se a regra 70/20/10 :
-70% Bege Neutro/Cinza Antracite: Tons de base para equilíbrio e conforto visual.
-20% Dourado Sofisticado/Cores Nacionais: Acentos de autoridade e brasilidade.
-10% Cores Funcionais: Alertas e categorização de fluxo.
-Paleta Primária
-Dourado Sofisticado: Aplicado em elementos de destaque e no logotipo ("S" estilizado), simbolizando a nobreza e a tradição.
-Cinza Antracite: Utilizado para a estrutura da interface, transmitindo solidez e autoridade técnica.
-Cores Nacionais (Verde Esmeralda, Amarelo Ouro, Azul Cerúleo): Integradas de forma elegante em elementos de microinteração para evocar a soberania nacional.
-Resolução do Paradoxo Cromático (Autoridade vs. Alerta)
-Conforme requisitos técnicos, a cor Vermelha possui uso dual. Para evitar ambiguidade semântica, o sistema adota tratamentos gráficos distintos:
-Status de Autoridade (Membros da Corte): O vermelho é aplicado de forma sólida dentro de círculos ou molduras elegantes.
-Status de Alerta (Restrição de Acesso): O vermelho é aplicado como um glow pulsante ou borda de advertência em torno do ícone de segurança, sinalizando risco imediato via integração com o sistema 'Visite'.
-Cor
-Aplicação Semântica
-Categoria / Estado
-Vermelho
-Alta Hierarquia / Alerta Crítico
-Desembargadores / Restrição 'Visite'
-Verde
-Confirmação / Presença
-Magistrados / Check-in Concluído
-Azul
-Informativo / Externo
-Promotores / Autoridades de Outros Órgãos
-Amarelo
-Atenção / Pendência
-Homenageados / Diplomandos
-Cinza
-Inativo / Processado
-Autoridades já anunciadas em Nominata
-A relevância estratégica ("E daí?"): O alto contraste e a segmentação funcional permitem que o cerimonialista decodifique o plenário com um relance. A diferenciação entre categorias por tratamento de borda e cor elimina a latência na tomada de decisão, essencial para manter o fluxo do protocolo sem interrupções.
-3. Catálogo Detalhado de Ícones Funcionais
-Os ícones do SOLENE são unidades atômicas que representam objetos de negócio específicos. Suas linhas são finas, elegantes e seguem o estilo semi-flat com sombras sutis de profundidade.
-Convite: Representação minimalista de um envelope oficial com selo digital. Simboliza a gestão de convites e o fluxo de autocadastro integrado ao Crepúsculo.
-Segurança: Escudo estilizado com linhas de varredura. Representa a integração direta com o sistema 'Visite', sinalizando a validação automática de restrições de acesso.
-Mesa de Honra: Ícone de bilateralidade simétrica, representando o centripetalismo da autoridade. O símbolo reflete a ordenação rigorosa por precedência conforme o Decreto Federal nº 70.274/1972 .
-Nominata: Microfone de púlpito estilizado em linhas contínuas. Possui estados dinâmicos: vibrante (pendente de anúncio) e Cinza Transmido (autoridade já anunciada), otimizando o fluxo do mestre de cerimônias.
-Diplomação: Representação moderna de uma certificação digital com o brasão da República simplificado. Vincula o ato à Resolução TSE nº 23.677/2021 , unindo tradição e modernidade eletrônica.
-Mapa de Assentos: Grade geométrica inspirada na "Ágora" (praça circular), com marcações de setores coloridos para controle espacial do plenário.
-Credenciamento: Estilização de um leitor ótico interagindo com um QR Code. Foca na agilidade do check-in e na redução de filas operacionais.
-Histórico: Ícone de ampulheta integrada a um arquivo documental. Representa a preservação da memória institucional e o acervo das solenidades passadas.A relevância estratégica ("E daí?"): A padronização iconográfica atua como uma linguagem franca entre as equipes de recepção, segurança e magistrados. Ao reduzir a ambiguidade visual, o sistema SOLENE assegura que a complexidade dos eventos de diplomação seja gerida com a precisão de um relógio institucional.
-4. Diretrizes Técnicas e Implementação UI/UX
-A aplicação dos ícones deve seguir os princípios do Design Atômico , garantindo que cada componente seja escalável e interoperável dentro do ecossistema Crepúsculo.
-Pixel-Perfect Grid e Escalabilidade
-Os ícones devem ser implementados em formato vetorial (SVG), construídos sobre uma grade de 24x24 pixels com áreas de respiro de 2 pixels. Isso garante a responsividade e a legibilidade em dispositivos móveis ( tablets de recepção) e monitores de alta resolução em plenário.
-Estados e Adaptabilidade de Fundo
-A consistência visual exige que o comportamento dos ícones seja previsível:
-Fundos Claros (Bege): Ícones em Cinza Antracite com preenchimento nas cores funcionais.
-Fundos Escuros (Antracite): Ícones com contornos em Dourado ou Branco Puro para maximizar o contraste.
-Microinterações: O uso de estados de "Hover" e "Active" deve utilizar a saturação das cores funcionais (Verde para sucesso, Amarelo para pendência) para fornecer feedback imediato ao operador.
-Manutenção e Interoperabilidade
-Para evitar a degradação da marca institucional a longo prazo, qualquer novo ícone adicionado ao sistema deve obrigatoriamente seguir o peso de linha de 1.5pt e a curvatura de borda definida para os ícones originais do SOLENE.A relevância estratégica ("E daí?"): O cumprimento rigoroso destas especificações técnicas não é apenas uma questão de estética, mas de sustentabilidade do sistema . A uniformidade entre dispositivos reforça a confiabilidade do SOLENE perante autoridades externas, projetando uma imagem de modernidade tecnológica indissociável da segurança jurídica e institucional do TRE-AC.Através deste design, o TRE-AC reafirma seu compromisso com a excelência, onde a tecnologia serve à tradição e a precisão visual dignifica a Justiça Eleitoral brasileira.
+<0002868-63.2026.6.01.8000>
+Portaria Presidência Nº 389/2026 PRESI/GAPRES
+
+O DESEMBARGADOR LOIS CARLOS ARRUDA, PRESIDENTE DO TRIBUNAL REGIONAL ELEITORAL DO ACRE, no uso das atribuições legais, destacando-se as disposições contidas no art. 19, incisos LV e LVII, do Regimento Interno, e
+
+Considerando a necessidade de disciplinar o funcionamento das unidades do Tribunal durante o recesso forense;
+
+Considerando o que consta do Processo SEI n.º 0002868-63.2026.6.01.8000,
+
+ 
+
+R E S O L V E:
+
+ 
+
+Art. 1º Estabelecer que o atendimento ao público, durante o recesso forense, na Secretaria do Tribunal e nas Zonas Eleitorais do Estado, ocorrerá das 8h às 12h, nos dias 21, 22, 23, 28, 29 e 30 de dezembro de 2026 e 4, 5 e 6 de janeiro de 2027.  
+
+Parágrafo único. As Zonas Eleitorais funcionarão em regime de plantão presencial, com 1 (uma/um) servidora(r) por dia.
+
+Art. 2º. Suspender o curso dos prazos processuais no período de 20 de dezembro de 2026 a 20 de janeiro de 2027, inclusive, nos termos do art. 220 do Código de Processo Civil¹.
+
+Art. 3º. As atividades desempenhadas pelas(os) servidoras(res) durante o recesso serão restritas ao fechamento do exercício de 2026 e às demandas que não puderem ser executadas em período anterior ou posterior ao recesso forense.
+
+Parágrafo único. As(os) servidoras(res) envolvidas(os) nas atividades previstas no caput deverão submeter à Diretoria-Geral, na forma regulamentar, as solicitações de serviço extraordinário por meio do Sistema de Gerenciamento de Serviços Extraordinários.
+
+Art. 4º. Esta Portaria entra em vigor na data de sua publicação.
+
+ 
+
+Publique-se e cumpra-se.
+
+ 
+
+Desembargador LOIS ARRUDA,
+
+Presidente do Tribunal Regional Eleitoral do Estado do Acre.
+
+ 
+
+¹ Art. 220. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive. (Lei n. 13.105/2015 – Código de Processo Civil).
+
+Rio Branco, 11 de novembro de 2026.
+
+<\0002868-63.2026.6.01.8000>
+
+---
+
+<0000792-76.2016.6.24.8000>
+Ofício nº 38 / 2016 - PRESI/GAPRES
+
+Rio Branco, 04 de fevereiro de 2016.
+
+A Sua Excelência o Senhor  
+Desembargador RAIMUNDO HOLANDA REIS  
+Presidente do Tribunal Regional Eleitoral do Pará  
+Belém-PA
+
+Assunto: Solicita cessão de sistema.
+
+Senhor Presidente,
+Cumprimento-o cordialmente, ao tempo que lhe informo que este Tribunal planeja implantar o sistema Gerenciador de Serviços Extraordinários - GSE e o AELIS, ambos desenvolvidos por esse Tribunal, os quais atendem às nossas demandas.
+
+Assim sendo, consulto Vossa Excelência sobre a possibilidade de cessão das mencionadas soluções, as quais serão adaptadas para atender às necessidades do TRE do Acre, para o que solicito o apoio remoto da equipe técnica desse Tribunal, quando da sua implantação.
+
+Atenciosamente,
+
+---
+
+E-mail 320 - SSO/CIE
+
+Sandro,
+
+Tu pode exportar o schema SRH2_VIEW, para implatação da solução no TRE-AC?
+
+Atenciosamente,
+
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Para: "edcley" <edcley@tre-ac.jus.br>
+Enviadas: Segunda-feira, 25 de abril de 2016 9:03:44
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+    Edcley,
+ 
+    Segue o solicitado.
+ 
+CREATE OR REPLACE VIEW "SRH2_VIEW"."VW_SERVIDOR_CARGO_ESPEC"
+    ("MATRICULA","NOME","CARGO","AREA","Especialidade","FUNCAO",
+    "UNIDADE") AS
+    select "MATRICULA","NOME","CARGO","AREA","Especialidade",
+    "FUNCAO","UNIDADE" 
+    from ( 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, ca.des_cargo Cargo, ATIV.DS Area,E.DS "Especialidade", o.NOME_COM Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.provimento p,srh2.vagas_cat_func v,srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, srh2.cargo ca, srh2.cargo cb, srh2.QFC_OCUP_COM O, srh2.tab_area_ativ ativ, srh2.tab_espec e, srh2.qvg_ativ_espec q, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo= CA.seq_cargo 
+and CA.novo_cargo = CB.seq_cargo(+) 
+and ca.novo_cargo is null 
+AND O.MAT_SERVIDOR=S.MAT_SERVIDOR(+) 
+and o.dt_dispensa is null 
+and q.espec = e.cd 
+and q.ativ = ativ.cd 
+and v.seq_cargo = ca.seq_cargo 
+and nvl(v.nova_area_espec,v.ativ_espec)=q.cd 
+and v.vg_sit<>'R' 
+and p.mat_servidor = s.mat_servidor 
+and p.cd (+) = v.seq_cargo 
+and p.nr(+) = v.nr  
+and p.dt_vacancia is null 
+) 
+union 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, cb.des_cargo Cargo, ATIV.DS Area, E.DS "Especialidade", o.NOME_COM Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.provimento p,srh2.vagas_cat_func v,srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, srh2.cargo ca, srh2.cargo cb, srh2.QFC_OCUP_COM O,srh2.tab_area_ativ ativ, srh2.tab_espec e, srh2.qvg_ativ_espec q, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo= CA.seq_cargo 
+and CA.novo_cargo = CB.seq_cargo(+) 
+and ca.novo_cargo is not null 
+AND O.MAT_SERVIDOR=S.MAT_SERVIDOR(+) 
+and o.dt_dispensa is null 
+and q.espec = e.cd 
+and q.ativ = ativ.cd 
+and v.seq_cargo = ca.seq_cargo 
+and nvl(v.nova_area_espec,v.ativ_espec)=q.cd 
+and v.vg_sit<>'R' 
+and p.mat_servidor = s.mat_servidor 
+and p.cd (+) = v.seq_cargo 
+and p.nr(+) = v.nr  
+and p.dt_vacancia is null 
+) 
+union 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, ca.des_cargo Cargo, ATIV.DS Area, E.DS "Especialidade", 'Sem Função' Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.provimento p,srh2.vagas_cat_func v,srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, srh2.cargo ca, srh2.cargo cb, srh2.tab_area_ativ ativ, srh2.tab_espec e, 
+  srh2.qvg_ativ_espec q, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo= CA.seq_cargo 
+and CA.novo_cargo = CB.seq_cargo(+) 
+and ca.novo_cargo is null 
+and s.mat_servidor not in (select o2.mat_servidor from srh2.qfc_ocup_com o2 where o2.dt_dispensa is null) 
+and q.espec = e.cd 
+and q.ativ = ativ.cd 
+and v.seq_cargo = ca.seq_cargo 
+and nvl(v.nova_area_espec,v.ativ_espec)=q.cd 
+and v.vg_sit<>'R' 
+and p.mat_servidor = s.mat_servidor 
+and p.cd (+) = v.seq_cargo 
+and p.nr(+) = v.nr  
+and p.dt_vacancia is null 
+) 
+union 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, cb.des_cargo Cargo, ATIV.DS Area ,E.DS "Especialidade", 'Sem Função' Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.provimento p,srh2.vagas_cat_func v,srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, srh2.cargo ca, srh2.cargo cb, srh2.tab_area_ativ ativ, srh2.tab_espec e, srh2.qvg_ativ_espec q, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo= CA.seq_cargo 
+and CA.novo_cargo = CB.seq_cargo(+) 
+and ca.novo_cargo is not null 
+and s.mat_servidor not in (select o2.mat_servidor from srh2.qfc_ocup_com o2 where o2.dt_dispensa is null) 
+and q.espec = e.cd 
+and q.ativ = ativ.cd 
+and v.seq_cargo = ca.seq_cargo 
+and nvl(v.nova_area_espec,v.ativ_espec)=q.cd 
+and v.vg_sit<>'R' 
+and p.mat_servidor = s.mat_servidor 
+and p.cd (+) = v.seq_cargo 
+and p.nr(+) = v.nr  
+and p.dt_vacancia is null 
+) 
+union 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, 'Sem Cargo' Cargo, 'Sem Area' Area, 'Sem Especialidade' "Especialidade",o.NOME_COM Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, srh2.QFC_OCUP_COM O, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo is null 
+AND O.MAT_SERVIDOR=S.MAT_SERVIDOR(+) 
+and o.dt_dispensa is null 
+) 
+union 
+(select 
+  l.mat_servidor Matricula, s.nom Nome, 'Sem Cargo' Cargo, 'Sem Area' Area, 'Sem Especialidade' "Especialidade",'Sem Função' Funcao, u.sigla_unid_tse||' - '||u.ds Unidade 
+from 
+  srh2.lotacao l, srh2.unidade_tse u, srh2.servidor s, srh2.tab_si_func tb, 
+  (select a.num_gabinete, c.nom 
+   from srh2.posses a, srh2.unidade_tse b, srh2.servidor c 
+   where a.matricula = c.mat_servidor 
+   and a.num_gabinete = b.cd 
+   and dat_posse = (select max(dat_posse) from srh2.posses where num_gabinete = b.cd)) p 
+where 
+l.cod_unid_tse = u.cd 
+and u.cd = p.num_gabinete (+) 
+and s.mat_servidor=l.mat_servidor 
+and l.dt_fim_lotacao is null 
+and tb.cd=s.cd_si_func 
+and u.cd=l.cod_unid_tse 
+and s.cargo is null 
+and s.mat_servidor not in (select o3.mat_servidor from srh2.qfc_ocup_com o3 where o3.dt_dispensa is null) 
+) 
+) 
+order by 2
+ 
+Sandro Tadaiesky
+Seção de Banco de Dados
+TRE-PA
+ 
+------------- Mensagem anterior -------------  
+
+From: Edcley
+Sent: Friday, April 22, 2016 12:04 PM
+To: Sandro Tadaiesky
+Subject: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+Prezado Sandro,
+ 
+Também preciso do SQL  da VIEW:
+ 
+VW_SERVIDOR_CARGO_ESPEC
+ 
+Atenciosamente,
+ 
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Para: "edcley" <edcley@tre-ac.jus.br>
+Enviadas: Terça-feira, 22 de março de 2016 12:43:35
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+    Edcley,
+ 
+    Segue o solicitado. Desculpe a demora. Estava de férias e retornei hoje.
+ 
+CREATE OR REPLACE VIEW "SRH2_VIEW"."VW_LOTACAO_ATUAL"
+    ("MAT_SERVIDOR","NOM","DT_INI_LOTACAO","DT_FIM_LOTACAO","CD",
+    "SIGLA_UNID_TSE","UNIDADE_SUPERIOR","EDIFICIO","TELEFONE",
+    "DS","RAMAL_SERVIDOR") AS
+    SELECT l.mat_servidor,
+    s.nom,
+    l.dt_ini_lotacao,
+    l.dt_fim_lotacao,
+    ut.cd,
+    ut.sigla_unid_tse,
+    us.ds unidade_superior,
+    e.ds edificio,
+    e.telefone,
+    UT.DS,
+    r.ramal_unidade
+  FROM srh2.lotacao l,
+    srh2.servidor s,
+    srh2.unidade_tse ut,
+    srh2.tab_edi e,
+    srh2.unidade_tse us,
+    srh2.qdf_ramais_unidade R
+  WHERE s.mat_servidor  = l.mat_servidor
+  AND ut.cd             = l.cod_unid_tse
+  AND e.cd              = ut.cd_edi
+  AND ut.cod_unid_super = us.cd (+)
+  AND r.cd(+)            =ut.cd
+  AND l.dt_ini_lotacao  =
+    (SELECT MAX(l1.dt_ini_lotacao)
+    FROM srh2.lotacao l1
+    WHERE l1.mat_servidor = l.mat_servidor
+    )
+  AND (l.dt_fim_lotacao IS NULL
+  OR l.dt_fim_lotacao    > sysdate)
+ 
+Sandro Tadaiesky
+Seção de Banco de Dados
+TRE-PA
+
+------------- Mensagem anterior -------------  
+
+From: Edcley
+Sent: Friday, March 18, 2016 4:03 PM
+To: Sandro Tadaiesky
+Subject: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+poderiam me enviar a DDL da view  vw_lotacao_atual ?
+ 
+ 
+Atenciosamente,
+ 
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Edcley" <edcley@tre-ac.gov.br>
+Para: "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Enviadas: Quinta-feira, 17 de março de 2016 9:46:55
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+mestre,  pode me ajudar na solicitação abaixo?
+ 
+Atenciosamente,
+ 
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Edcley" <edcley@tre-ac.gov.br>
+Para: "Cayo Paiva" <cayopaiva@tre-pa.gov.br>, "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Enviadas: Segunda-feira, 14 de março de 2016 10:32:43
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+Prezados,
+ 
+A view  vw_lotacao_atual pertence  a qual  schema, não a possuo no srh2?
+ 
+ 
+CREATE OR REPLACE FORCE VIEW "SRH2_VIEW"."VW_SERVIDOR" ("MAT_SERVIDOR", "NUM_TIT_ELE", "NOM", "DT_EXERCICIO", "E_MAIL", "ATIVO", "DES_NIVEL", "CARGO", "AREA", "ESPECIALIDADE", "COD_UNIDADE_ATUAL", "DT_NASC", "DT_DESLIG", "NUM_CPF") AS 
+  select s.mat_servidor,
+       s.num_tit_ele,
+       s.nom,
+       min(p.dt_exercicio) as dt_exercicio,
+       s.e_mail,
+       decode(s.cd_si_func, 6, 1, 8, 1, 10, 1, 14, 1, 24, 1, 0) ativo,
+       n.des_nivel,
+       decode(cg1.des_cargo, null, cg.des_cargo, cg1.des_cargo) cargo,
+       esp.Area Area,
+       esp."Especialidade" especialidade,
+       la.cd cod_unidade_atual,
+       s.dt_nasc, s.dt_deslig, s.num_cpf
+  from srh2.servidor s
+  left join vw_servidor_cargo_espec esp on s.mat_servidor = esp.matricula
+  left join srh2.cargo cg on s.cargo = cg.seq_cargo
+  left join srh2.provimento p on s.mat_servidor = p.mat_servidor
+                             and s.cargo = p.cd
+                             and s.num_vaga = p.nr
+  left join srh2.tab_nivel n on cg.cd_nivel = n.cd_nivel
+  left join srh2.cargo cg1 on cg.novo_cargo = cg1.seq_cargo
+  left join vw_lotacao_atual la on s.mat_servidor = la.mat_servidor
+group by s.mat_servidor,
+          s.num_tit_ele,
+          s.nom,
+          n.des_nivel,
+          cg.des_cargo,
+          p.dt_exercicio,
+          cg1.des_cargo,
+          s.e_mail,
+          cd_si_func,
+          esp.Area,
+          esp."Especialidade",
+          la.cd,
+          s.dt_nasc, s.dt_deslig, s.num_cpf;
+ 
+Atenciosamente,
+ 
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Cayo Paiva" <cayopaiva@tre-pa.gov.br>
+Para: edcley@tre-ac.gov.br
+Cc: "I-SBD-Aliases" <SBD@tre-pa.gov.br>
+Enviadas: Terça-feira, 1 de março de 2016 6:57:57
+Assunto: ENC: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+ 
+Prezado Edcley, bom dia.
+
+Seguem os scripts de criação das views do SRH2_VIEW que o ADMGSE faz referência. Basta criar o esquema SRH2_VIEW, executar os scripts e conceder as permissões se for o caso. Quaisquer dúvidas estamos à disposição.
+
+GRANT SELECT ON SRH2_VIEW.VW_SERVIDOR TO ADMGSE;
+
+GRANT SELECT ON SRH2_VIEW.VW_SERVIDORES_TIPO TO ADMGSE;
+
+Atenciosamente,
+
+Cayo Paiva
+
+STI/COSIS/Seção de Banco de Dados
+cayopaiva@tre-pa.gov.br
+Tribunal Regional Eleitoral do Pará
+(91) 32134545
+
+------------- Mensagem anterior -------------  
+
+De: Sandro Tadaiesky [mailto:stadaies@tre-pa.gov.br] 
+Enviada em: terça-feira, 1 de março de 2016 08:22
+Para: sbd@tre-pa.gov.br
+Assunto: Fw: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+   Amigos,
+
+    Encaminhem para o Edcley os objetos do ADMGSE que façam referência ao SRH2_VIEW
+
+Sandro Tadaiesky
+Seção de Banco de Dados
+TRE-PA
+
+------------- Mensagem anterior -------------  
+
+
+From: Edcley
+Sent: Monday, February 29, 2016 7:40 PM
+To: Sandro Tadaiesky
+Subject: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Prezado Sandro,
+
+Poderia me enviar também o schema SRH2_VIEW,  algumas funções do ADMGSE fazem referência a esse schema.
+
+
+Atenciosamente,
+
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Para: "edcley" <edcley@tre-ac.jus.br>
+Cc: sfreitas@tre-pa.gov.br
+Enviadas: Quinta-feira, 25 de fevereiro de 2016 9:11:44
+Assunto: Re: Fwd: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+    Edcley,
+
+    Segue o arquivo solicitado.
+
+    Estou encaminhando também outro dump, feito com expdp.
+
+    Qualquer dúvida, entre em contato com sbd@tre-pa.gov.br
+
+   Att.
+
+Sandro Tadaiesky
+Seção de Banco de Dados
+TRE-PA
+
+------------- Mensagem anterior -------------  
+
+From: Edcley
+Sent: Thursday, February 25, 2016 10:32 AM
+To: stadaies@tre-pa.gov.br
+Cc: sfreitas@tre-pa.gov.br
+
+Subject: Fwd: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Prezado Sandro,
+
+bom dia!
+
+
+O nosso banco de dados ORACLE está na versão 11G, que por algum motivo não importa o arquivo admgse.dmp,  creio que o mesmo foi exportado em uma versão do ORACLE anterior.
+
+solicito, se possível, que o TRE/PA envie  os DDL's  do banco de dados ADMGSE,  por favor
+
+obrigado
+
+Atenciosamente,
+
+Atenciosamente,
+
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: "Edcley" <edcley@tre-ac.gov.br>
+Para: rosana@tre-ac.gov.br
+Cc: "Coordenadoria de Infra-estrutura" <cie@tre-ac.jus.br>
+Enviadas: Quinta-feira, 11 de fevereiro de 2016 16:39:22
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Prezada Secretária,
+
+O nosso banco de dados ORACLE está na versão 11G, que por algum motivo não importa o arquivo admgse.dmp,  creio que o mesmo foi exportado em uma versão do ORACLE anterior.
+
+solicito, se possível, que o TRE/PA envie  os DDL's  do banco de dados ADMGSE,  por favor
+
+obrigado
+
+Atenciosamente,
+
+Edcley Firmino
+SSO - Seção de Suporte Operacional
+E-mail: edcley@tre-ac.gov.br
+(68) 3212-4472 / 9212-7980
+
+------------- Mensagem anterior -------------  
+
+De: rosana@tre-ac.gov.br
+Para: "Coordenadoria de Infra-estrutura" <cie@tre-ac.jus.br>, "Edcley" <edcley@tre-ac.gov.br>
+Enviadas: Terça-feira, 2 de fevereiro de 2016 12:14:14
+Assunto: Fwd: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Prezados, por favor, providenciar.
+
+Att.
+
+Rosana Magalhães da Silva
+Secretária de Tecnologia da Informação - TRE-AC
+68-32124447
+
+------------- Mensagem anterior -------------  
+
+De: "Sandro Tadaiesky" <stadaies@tre-pa.gov.br>
+Para: "felipe brito" <felipe.brito@tre-pa.gov.br>, rosana@tre-ac.gov.br
+Cc: "SBD" <SBD@TRE-PA.GOV.BR>, "Salomão Freitas Júnior" <sfreitas@tre-pa.gov.br>
+Enviadas: Terça-feira, 2 de fevereiro de 2016 8:35:13
+Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+    Rosana,
+
+    Encaminho arquivo anexo com dump do esquema de banco e export da aplicação. Para implantar, basta seguir os passos abaixo:
+
+    1. Criar usuário ADMGSE, senha ADMGSE, com os privilégios CONNECT, RESOURCE, CREATE MATERIALIZED VIEW, CREATE JOB, CREATE SEQUENCE, CREATE TRIGGER, CREATE VIEW;
+
+    2. Executar os grants do arquivo anexo (admgse_grants.sql);
+
+    3. Importar o dump do esquema ADMGSE;
+
+    4. Criar workspace e usuário ADMGSE no APEX;
+
+    5. Identificar o Workspace_Id da workspace criada e substituir no export da aplicação (f114.sql), no número a seguir na linha wwv_flow_application_install.get_workspace_id;
+
+    6. Importar a aplicação e as imagens em anexo;
+
+    7. Importar o plug-in anexo (item_type_plugin_com_iranapex_timepicker.sql)
+
+    As regras de negócio foram implementadas em procedures/functions/views materializadas no banco e em dynamic actions/validações dentro da aplicação. Algumas delas vocês provavelmente vão precisar ajustar para adequação às regras do seu TRE. A autenticação está sendo feita no LDAP (Shared Components-Authentication Schemes). Estamos usando o APEX 4.2 e o banco 10.2.0.4
+
+    Qualquer dúvida, favor entrar em contato com sbd@tre-pa.gov.br
+
+    Att.
+
+Sandro Tadaiesky
+Seção de Banco de Dados
+TRE-PA
+
+------------- Mensagem anterior -------------  
+
+From: Felipe Houat de Brito
+Sent: Monday, February 01, 2016 2:58 PM
+To: rosana@tre-ac.gov.br
+Cc: SBD ; Salomão Freitas Júnior
+
+Subject: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Oi Rosana!
+
+Via Presidência. Aproveito o ensejo para comunicar que nossa Seção de Banco de Dados da Coordenadoria de Sistemas já possui um pacote pronto para exportação, se quiser antecipar os trâmites, segue o contato do colega Sandro Tadaiesky, chefe da Seção, VOIP 918815, ou (91) 3213-4545.
+
+Att.,
+
+Felipe Houat de Brito, Msc.
+Secretário de Tecnologia da Informação - STI
+felipe.brito@tre-pa.gov.br
+www.tre-pa.jus.br
+Fone: (91) 3213-4697 / 99311-7224 / 98112-0700
+
+------------- Mensagem anterior -------------  
+
+Em 01/02/2016 13:08, rosana@tre-ac.gov.br escreveu:
+Felipe, muito obrigada!
+
+O DG gostou e pretende utilizar.
+
+A formalização da cessão do sistema deve ser via DG ou STI?
+
+
+As instruções para instalação está no manual?
+
+Att.
+
+Rosana Magalhães da Silva
+Secretária de Tecnologia da Informação - TRE-AC
+68-32124447
+
+------------- Mensagem anterior -------------  
+
+De: "Felipe Houat de Brito" mailto:felipe.brito@tre-pa.gov.br
+Para: "TRE-AC rosana" mailto:rosana@tre-ac.gov.br
+Cc: "Salomão Freitas Júnior" mailto:sfreitas@tre-pa.gov.br, "SBD" mailto:SBD@TRE-PA.GOV.BR
+Enviadas: Segunda-feira, 1 de fevereiro de 2016 6:20:09
+Assunto: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordinário - GSE. Acesso a base de testes.
+
+Prezada Rosana,
+
+Segue acesso à base de testes do Sistema GSE. Talvez não seja tão simples assim de entender todo o funcionamento apenas observando. No entanto, lembre-se da sistemática que expliquei quando conversamos, aqui resumida nas principais etapas:
+
+Etapa Inicial:
+
+Equipes se reúnem e tentam fazer um planejamento alto nível do que irão realizar mês a mês como forma de estimar o recurso necessário em pecúnia e folga;
+Isso não deu certo aqui no Pará, apesar do planejamento, algumas unidades por exemplo, chegaram a pedir o suficiente para todos os servidores ficarem até 22h diariamente (não entenderam o modelo);
+No final a SGP observou o histórico efetivamente realizado e dividiu os valores de horas extras em conta seca do tipo: "temos 4.000.000,00, então 800.000 são para a STI, 1,2M para a SJ,..."
+Cada secretário então fez só a distribuição destes recursos (inclusive do limite de folgas) nos meses;
+O dia da eleição foi excluído do cálculo, no TRE existe uma prática de sempre se pagar tudo realizado no dia da eleição. Faz-se uma estimativa de 08h-10h horas por servidor;
+Funcionamento Geral:
+
+Até o 20º dia do mês anterior ao planejado:
+Macrogestor (secretários e assessores, em alguns casos coordenadores):
+Registram o planejamento dia a dia de seus servidores, associando a unidade onde este irá trabalhar (que pode ser diferente da de origem), com seus respectivos processos de trabalho;
+*É possível cadastrar para um período;
+O cadastro pode ser de pecúnia ou folga, dentro dos limites estabelecidos pela SGP em momento anterior ao início da execução de serviço extraordinário;
+É possível acompanhar o saldo do mês e também ver o valor da hora do servidor com base na sua efetiva remuneração, desta forma é possível dosar a participação dos mesmos a fim de maximizar o recurso da unidade;
+Caso esgote o saldo, é possível antecipar até 25% do próximo mês;
+Caso sobre, o saldo é transferido para o próximo mês;
+O DG pode acompanhar e aprova o planejamento de cada unidade;
+Durante a execução:
+O Sistema apresenta vários relatórios que comparam a frequencia com o planejado, permitindo que durante o mês em curso, o macrogestor faça o balanceamento entre os servidores;
+O DG precisa aprovar novamente;
+Cada servidor pelo SGRHWeb consegue acompanhar o seu efetivamente realizado (em pecúnia e folga);
+Etapa de pagamento:
+Encerrado o mês em questão a SGP consegue calcular o saldo com grande velocidade, já que existem relatórios próprios para este extrado de pagamento;
+As folgas são automaticamente acrescidas no Banco de Horas - Frequência Nacional;
+ 
+Qualquer dúvida, estamos à disposição. Sugiro uma visita ao TRE-PA para conhecer melhor o sistema e já aproveitar para conhecer o AELIS tbm, já estamos na versão 2016, com novos módulos e refatoração dos anteriores..
+
+Um abraço.
+
+Felipe. 
+
+
+Salomão,
+
+Por favor, elabore uma base de testes do AELIS 2014 para a Rosana acompanhar.
+ 
+------------- Mensagem anterior -------------  
+ 
+
+Felipe Houat de Brito, Msc.
+Secretário de Tecnologia da Informação - STI
+felipe.brito@tre-pa.gov.br
+www.tre-pa.jus.br
+Fone: (91) 3213-4697 / 99311-7224 / 98112-0700
+
+-------- Mensagem encaminhada --------
+
+Assunto: GSE - Base de Teste
+Data: Fri, 29 Jan 2016 15:31:54 -0300
+De: Wagner mailto:wmiranda@tre-pa.gov.br
+Para: Felipe Houat de Brito mailto:felipe.brito@tre-pa.gov.br
+CC: Salomão Freitas Júnior mailto:sfreitas@tre-pa.gov.br, SBD - Seção de Banco de Dados e Implantação de Sistemas mailto:SBD@TRE-PA.GOV.BR
+
+http://10.13.0.70:8081/apex/f?p=129
+ 
+usuário e senha: testegse
+ 
+O perfil é Admin.
+ 
+--
+Wagner Alves
+STI/COSIS/Seção de Banco de Dados
+wmiranda@tre-pa.gov.br
+Tribunal Regional Eleitoral do Pará
+(91) 3213 4545
+ 
+---
+
+Informação Nº 0069766 - PRESI/DG/STI/CIE/SSO
+
+Sistema disponibilizado no endereço  http://admgse.tre-ac.gov.br:8080/apex/f?p=114
+
+---
+
+PROCESSO: 0000792-76.2016.6.24.8000
+INTERESSADO: DIRETORIA-GERAL
+ASSUNTO: Implantação do GSE no TRE-AC 
+
+Despacho nº 0071932 / 2016 - PRESI/DG/STI/GSTI
+
+Senhor Diretor,
+
+Informo que encontra-se instalado o Sistema Gerenciador de Serviços Extraordinários, do TRE-PA.
+
+O acesso pode ser feito por meio do link  http://admgse.tre-ac.gov.br:8080/apex/f?p=114.
+
+<\0000792-76.2016.6.24.8000>
+
+---
+
+<0000557-80.2018.6.01.8000>
+
+Plano de Demandas - Prioridades (0192771)
+
+|Form. SEI nº |Demandante |Descrição da Necessidade |Justificativa |Abrangência |Possui Prazo? |OBSERVAÇÔES|
+|--- |--- |--- |--- |--- |--- |---|
+|23 |GADG |Necessidade sistematizar tecnicamente a gestão do serviço extraordinário com a criação de uma ferramenta eletrônica que possibilite a efetivação de uma nova rotina, com a integração entre os sistemas de gestão de pessoas desta Justiça Eleitoral (Frequência Nacional). |A  implantação de uma ferramenta eletrônica específica possibilitará melhor gerenciamento do procedimento de serviço extraordinário. |Todo o Tribunal (Zonas e Secretaria). |sim. até o início das Eleições 2018| Foi concluída a instalação da solução do TRE-PA. Não foi possível iniciar o uso do sistema sem um treinamento. Estamos solicitando a colaboração do TRE PA, presencial.|
+
+<\0000557-80.2018.6.01.8000>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
+
+<>
+<\>
+
+---
