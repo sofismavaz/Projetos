@@ -2,6 +2,12 @@
 
 O Tribunal dando continuidade a construção de seus processos controle, buscará implantar o modelo de Gestão do cumprimento de Horas Extraordinárias na prestação dos serviços executados pelos serventuários da Justiça Eleitoral Acreana.
 
+## Expectativas para o Porjeto
+
+Após a experiência de uso do GSE, identificou-se muitas limitações, que vão desde a dificuldade de habilitar a aplicação no início do exercício orçamentário, até a necessidade de se inserir diretamente nos campos da base de dados, as configurações e informações relevantes para cálculo e unidades que compõe a hierarquia do Tribunal.
+
+Visando superar esses carência e adicionar funcionalidades como a integração aos mecanismos de duplo fator de autenticação Institucional, acesso direto às basese do cadastro de pessoas, a nova aplicação fará parte do monolito.
+
 ## Gestão dos Serviços Extraordinários
 
 A partir do levantamento das diretrizes e normativos que regem a jornada de trabalho do servidor público federal, a equipe técnica de TIC buscará criar o software **Láurea - Gestão dos Serviços Extraordinários, através dos controles de horas extras** cumpridas por servidores durante o cumprimento regular de suas atribuições, atentando-se principalmente pela Lei nº 8.112/1990 (arts. 73 e 74) e pela Resolução CNJ nº 88/2009, complementadas por normativos dos conselhos superiores de cada ramo da Justiça. [1] (https://www.tst.jus.br/clep/legislacao-por-temas/servico-extraordinario-hora-extra)
