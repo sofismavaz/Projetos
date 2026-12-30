@@ -158,7 +158,8 @@ Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordi
     Edcley,
  
     Segue o solicitado.
- 
+
+```sql
 CREATE OR REPLACE VIEW "SRH2_VIEW"."VW_SERVIDOR_CARGO_ESPEC"
     ("MATRICULA","NOME","CARGO","AREA","Especialidade","FUNCAO",
     "UNIDADE") AS
@@ -334,7 +335,8 @@ and s.mat_servidor not in (select o3.mat_servidor from srh2.qfc_ocup_com o3 wher
 ) 
 ) 
 order by 2
- 
+```
+
 Sandro Tadaiesky
 Seção de Banco de Dados
 TRE-PA
@@ -370,6 +372,7 @@ Assunto: Re: [STI/TRE-PA] Cessão de Sistemas. Gerenciador de Serviço Extraordi
  
     Segue o solicitado. Desculpe a demora. Estava de férias e retornei hoje.
  
+```sql
 CREATE OR REPLACE VIEW "SRH2_VIEW"."VW_LOTACAO_ATUAL"
     ("MAT_SERVIDOR","NOM","DT_INI_LOTACAO","DT_FIM_LOTACAO","CD",
     "SIGLA_UNID_TSE","UNIDADE_SUPERIOR","EDIFICIO","TELEFONE",
@@ -403,7 +406,8 @@ CREATE OR REPLACE VIEW "SRH2_VIEW"."VW_LOTACAO_ATUAL"
     )
   AND (l.dt_fim_lotacao IS NULL
   OR l.dt_fim_lotacao    > sysdate)
- 
+```
+
 Sandro Tadaiesky
 Seção de Banco de Dados
 TRE-PA
@@ -453,6 +457,7 @@ Prezados,
 A view  vw_lotacao_atual pertence  a qual  schema, não a possuo no srh2?
  
  
+```sql
 CREATE OR REPLACE FORCE VIEW "SRH2_VIEW"."VW_SERVIDOR" ("MAT_SERVIDOR", "NUM_TIT_ELE", "NOM", "DT_EXERCICIO", "E_MAIL", "ATIVO", "DES_NIVEL", "CARGO", "AREA", "ESPECIALIDADE", "COD_UNIDADE_ATUAL", "DT_NASC", "DT_DESLIG", "NUM_CPF") AS 
   select s.mat_servidor,
        s.num_tit_ele,
@@ -488,7 +493,8 @@ group by s.mat_servidor,
           esp."Especialidade",
           la.cd,
           s.dt_nasc, s.dt_deslig, s.num_cpf;
- 
+```
+
 Atenciosamente,
  
 Edcley Firmino
@@ -508,9 +514,10 @@ Prezado Edcley, bom dia.
 
 Seguem os scripts de criação das views do SRH2_VIEW que o ADMGSE faz referência. Basta criar o esquema SRH2_VIEW, executar os scripts e conceder as permissões se for o caso. Quaisquer dúvidas estamos à disposição.
 
+```sql
 GRANT SELECT ON SRH2_VIEW.VW_SERVIDOR TO ADMGSE;
-
 GRANT SELECT ON SRH2_VIEW.VW_SERVIDORES_TIPO TO ADMGSE;
+```
 
 Atenciosamente,
 
