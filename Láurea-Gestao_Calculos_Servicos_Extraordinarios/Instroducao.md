@@ -988,8 +988,11 @@ Art. 2º. Determinar a publicação deste ato no Diário Eletrônico deste Tribu
 
 ---
 
-<>
-<\>
+<0001832-54.2024.6.01.8000>
+
+### AUDITORIA DAS CONTAS ANUAIS - 2024
+
+<\0001832-54.2024.6.01.8000>
 
 ---
 
