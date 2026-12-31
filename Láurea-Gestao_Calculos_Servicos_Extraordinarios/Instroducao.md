@@ -1,12 +1,10 @@
 #  Láurea - Gestão dos Serviços Extraordinários
 
-O Tribunal dando continuidade a construção de seus processos controle, buscará implantar o modelo de Gestão do cumprimento de Horas Extraordinárias na prestação dos serviços executados pelos serventuários da Justiça Eleitoral Acreana.
+O Tribunal carece de solução que possibilite a gestão dos serviços extraordinários dos servidores e após experimentar a solução GSE - Gerenciador de Serviços Extraordinários, desenvolvido em Oracle Apex pela equipe técnica do TRE-PA, identificou limitações em  suas funcionalidades, que vão desde inicializar a aplicação no início do exercício orçamentário, necessidade de inserir registros ou, configurações relevantes para cálculo diretamente na base de dados, até a necessidade de aprimorar a estimativa e o planejamento orçamentário, que ofereçam dados técnicos de previsão para uso nas eleições. E, fundamentado nos pareceres de auditoria que constituem o SEI 004704-18.2015.6.24.8000, dará início a construção de seus processos de controle, construindo o modelo de Gestão Institucional considerando que tais despesas se referem à gestão de pessoal, o titular da SAOF propõe que a responsabilidade pelo planejamento dos recursos e pela administração do sistema GSE seja atribuída à Coordenadoria de Gestão de Pessoas (COGEP) ou reassumida por esta Diretoria-Geral.
 
 ## Expectativas para o Porjeto
 
-Após a experiência de uso do GSE, identificou-se muitas limitações, que vão desde a dificuldade de habilitar a aplicação no início do exercício orçamentário, até a necessidade de se inserir diretamente nos campos da base de dados, as configurações e informações relevantes para cálculo e unidades que compõe a hierarquia do Tribunal.
-
-Visando superar esses carência e adicionar funcionalidades como a integração aos mecanismos de duplo fator de autenticação Institucional, acesso direto às basese do cadastro de pessoas, a nova aplicação fará parte do monolito.
+Buscará superar as carência operacionais adicionando funcionalidades de previsão orçamentária, controles de auditoria, elevar níveis de acesso e segurança com a integração aos mecanismos de duplo fator de autenticação Institucional, interconexão direta às bases do cadastro de pessoas.
 
 ## Gestão dos Serviços Extraordinários
 
@@ -53,7 +51,7 @@ Devido à alta demanda em anos de eleição, a Justiça Eleitoral mantém sistem
 
 * **SAEX (Sistema de Administração de Serviço Extraordinário)**: Utilizado no Tribunal Superior Eleitoral (TSE) para solicitação, planejamento e controle de cotas de horas extras, conforme regulamentado pela Portaria TSE nº 552/2025.  
 
-* **GSE (Gestão de Serviço Extraordinário)**: Sistema adotado por Tribunais Regionais Eleitorais (como o TRE-AP) para planejamento mensal prévio e envio para autorização da Diretoria-Geral.  
+* **GSE (Gestão de Serviço Extraordinário)**: Sistema adotado por Tribunais Regionais Eleitorais (como o TRE-PA) para planejamento mensal prévio e envio para autorização da Diretoria-Geral.  
 
 * **Sistemas de Frequência Eletrônica (ex: SGRH / Ponto Biométrico)**: Fazem o batimento automático entre as horas autorizadas no SAEX/GSE e o registro biométrico, descontando intervalos obrigatórios e apurando o saldo para pecúnia ou banco de horas. [1] (https://www.tre-ap.jus.br/legislacao/compilada/instrucao-normativa/2024/instrucao-normativa-no-4-de-26-de-marco-de-2024), [2] (https://www.tse.jus.br/legislacao/compilada/prt/2025/portaria-no-552-de-2-de-dezembro-de-2025), [3] (https://www.tse.jus.br/legislacao/compilada/prt/2026/portaria-no-380-de-26-de-junho-de-2026)
 
@@ -71,9 +69,14 @@ Devido à alta demanda em anos de eleição, a Justiça Eleitoral mantém sistem
 
 
 
-Histórico processual de origem no SEI, que disciplina o uso de sistema automatizado para gestão dos serviços extraordinário
+## Histórico processual de origem no SEI
+
+As seções a seguir registram o momento histórico da adoção do software GSE, desde a identificação das necessidades e sistematização dos controles dos serviços extraordinários.
 
 <0002868-63.2026.6.01.8000>
+
+### Procedimento que regulamenta o deferimento de serviços extraordinários
+
 Portaria Presidência Nº 389/2026 PRESI/GAPRES
 
 O DESEMBARGADOR LOIS CARLOS ARRUDA, PRESIDENTE DO TRIBUNAL REGIONAL ELEITORAL DO ACRE, no uso das atribuições legais, destacando-se as disposições contidas no art. 19, incisos LV e LVII, do Regimento Interno, e
@@ -82,11 +85,7 @@ Considerando a necessidade de disciplinar o funcionamento das unidades do Tribun
 
 Considerando o que consta do Processo SEI n.º 0002868-63.2026.6.01.8000,
 
- 
-
 R E S O L V E:
-
- 
 
 Art. 1º Estabelecer que o atendimento ao público, durante o recesso forense, na Secretaria do Tribunal e nas Zonas Eleitorais do Estado, ocorrerá das 8h às 12h, nos dias 21, 22, 23, 28, 29 e 30 de dezembro de 2026 e 4, 5 e 6 de janeiro de 2027.  
 
@@ -100,17 +99,10 @@ Parágrafo único. As(os) servidoras(res) envolvidas(os) nas atividades prevista
 
 Art. 4º. Esta Portaria entra em vigor na data de sua publicação.
 
- 
-
 Publique-se e cumpra-se.
 
- 
-
-Desembargador LOIS ARRUDA,
-
+Desembargador LOIS ARRUDA,  
 Presidente do Tribunal Regional Eleitoral do Estado do Acre.
-
- 
 
 ¹ Art. 220. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive. (Lei n. 13.105/2015 – Código de Processo Civil).
 
@@ -121,6 +113,9 @@ Rio Branco, 11 de novembro de 2026.
 ---
 
 <0000792-76.2016.6.24.8000>
+
+### Implantação software GSE
+
 Ofício nº 38 / 2016 - PRESI/GAPRES
 
 Rio Branco, 04 de fevereiro de 2016.
@@ -604,14 +599,11 @@ Prezado Sandro,
 
 bom dia!
 
-
 O nosso banco de dados ORACLE está na versão 11G, que por algum motivo não importa o arquivo admgse.dmp,  creio que o mesmo foi exportado em uma versão do ORACLE anterior.
 
 solicito, se possível, que o TRE/PA envie  os DDL's  do banco de dados ADMGSE,  por favor
 
 obrigado
-
-Atenciosamente,
 
 Atenciosamente,
 
@@ -724,7 +716,6 @@ O DG gostou e pretende utilizar.
 
 A formalização da cessão do sistema deve ser via DG ou STI?
 
-
 As instruções para instalação está no manual?
 
 Att.
@@ -776,7 +767,6 @@ Qualquer dúvida, estamos à disposição. Sugiro uma visita ao TRE-PA para conh
 Um abraço.
 
 Felipe. 
-
 
 Salomão,
 
@@ -848,13 +838,153 @@ Plano de Demandas - Prioridades (0192771)
 
 ---
 
-<>
-<\>
+<0002352-77.2025.6.01.8000>
+
+### Projeto Láurea - Gestão de Serviços Extraordinário
+
+PROCESSO:0002352-77.2025.6.01.8000
+INTERESSADO:GABINETE DA SECRETARIA DE ADMINISTRAÇÃO E ORÇAMENTO E FINANÇAS
+ASSUNTO:Controle orçamento de serviço extraordinário de pleitos
+
+Despacho nº 0818391 / 2025 - PRESI/DG/SAOF/GASAOF
+
+Durante muito tempo a distribuição e o acompanhamento da execução dos recursos destinados ao pagamento de serviços extraordinários relacionados com pleitos eleitorais foram realizados pela Diretoria-Geral. Essas atividades, assim como o gerenciamento do transporte de pessoal e material por aeronaves da Força Aérea Brasileira, vieram para a Secretaria de Administração, Orçamento e Finanças, a partir do momento em que assumi a titularidade.  
+
+2. Em 2018 passamos a utilizar o sistema de Gerenciamento de Serviço Extraordinário (GSE), desenvolvido pelo Tribunal Regional do Pará, que inicialmente era gerenciado pela Diretoria-Geral, mas também foi transferido a esta Secretaria.
+
+3. A Unidade de Controle Interno e Auditoria tem registrado em algumas oportunidades, como no caso da auditoria objeto do Procedimento 0001832-54.2024.6.01.8000, a necessidade de aprimorar a estimativa e o planejamento orçamentário, utilizando estudos técnicos prévios, tipo de eleição, considerando o estudo SEI 004704-18.2015.6.24.8000 que trata da melhoria da gestão do serviço extraordinário.
+
+4. Considerando que o controle e acompanhamento dos recursos ordinários relacionados com pessoal são realizados pela área de Gestão de Pessoas, parece-me crível que os recursos relacionados com serviços extraordinários e pagamento de jetons/gratificações eleitorais, que também dizem respeito a pessoal, devem seguir o mesmo caminho. 
+
+5. Recentemente o Tribunal Superior Eleitoral informou (0814886 e 0814887) a previsão de gastos com esse tipo de despesa para o pleito do ano vindouro, no montante de R$ 3.930.578,00 (três milhões, novecentos e trinta mil quinhentos e setenta e oito reais), que deve ser utilizado para o pagamento não só dos serviços extraordinários, mas também das gratificações eleitorais dos Membros da Corte e do Procurador Regional Eleitoral, naquilo que exceder as 8 (oito) sessões ordinárias, além das gratificações de Juízes-Membros e Procuradores Auxiliares.  
+
+6. Diante desse quadro, encaminho os autos à Diretoria-Geral, com sugestão de que o planejamento da utilização desses recursos, assim como o gerenciamento do sistema GSE fique com a área de Gestão de Pessoas ou com a própria Diretoria-Geral. 
+
+Despacho nº 0821872 / 2025 - PRESI/DG/GADG
+
+Trata-se de pedido de reavaliação da competência administrativa para o planejamento e execução dos recursos destinados ao pagamento de serviços extraordinários e gratificações eleitorais, anteriormente sob responsabilidade da Diretoria-Geral e atualmente atribuída à Secretaria de Administração, Orçamento e Finanças (SAOF), incluindo a gestão do sistema GSE, desenvolvido pelo Tribunal Regional Eleitoral do Pará e utilizado por este Regional desde 2018 (0818391).
+
+2. Registrou que, a partir de apontamentos da Unidade de Controle Interno e Auditoria, especialmente no âmbito do Procedimento SEI n. 0001832-54.2024.6.01.8000, foi destacada a necessidade de aprimorar o planejamento orçamentário com base em estudos técnicos e parâmetros específicos de cada pleito.
+
+3. Considerando que tais despesas se referem à gestão de pessoal, o titular da SAOF propõe que a responsabilidade pelo planejamento dos recursos e pela administração do sistema GSE seja atribuída à Coordenadoria de Gestão de Pessoas (COGEP) ou reassumida por esta Diretoria-Geral.
+
+4. Salientou, ainda, que o TSE já previu o montante de R$ 3.930.578,00 (três milhões, novecentos e trinta mil quinhentos e setenta e oito reais) para essas despesas no próximo pleito, incluindo gratificações de Membros da Corte e do Procurador Regional Eleitoral, naquilo que exceder as 8 (oito) sessões ordinárias, além das gratificações de Juízes-Membros e Procuradores Auxiliares.
+
+5. Diante do exposto, encaminhe-se o presente procedimento à Coordenadoria de Gestão de Pessoas (COGEP) para manifestação quanto à viabilidade de assumir o planejamento e gerenciamento dos recursos e do sistema GSE.
+
+6. Encaminhe-se também à Secretaria de Tecnologia da Informação (STI) para que informe se já existe versão atualizada do sistema GSE em uso no TRE do Pará ou em outro Regional e disponível para implementação neste TRE-AC.
+
+Informação Nº 0893515 - PRESI/DG/STI/GSTI
+
+Informamos que até o momento não recebemos a nova versão do TRE-PA, porém para cumprir solicitações de transparência e apontamentos de auditoria, desenvolvemos um painel de consolidação de dados que pode ser acedido pelo link https://visao.tre-ac.jus.br/painel/view/frequencia/
+
+Entendemos ser necessário o desenvolvimento de um sistema próprio de acompanhamento e autorização de Horas Extras, que nos dê independência de atualização e que nos permita evoluir a solução, de acordo com as necessidades deste Regional.
+
+Dessa forma, encaminho tal procedimento à CSCOR para ciência, e a SDBD para dar inicio ao projeto de desenvolvimento de um sistema de Autorização, Gestão e acompanhamento de horas extras.
+
+Quanto ao painel citado no primeiro parágrafo, ele deve atender por hora, as reinvidicações das unidades em relação ao acompanhamento pessoal e das suas macrounidades de gestão.
+
+É a informação e encaminhamento que fazemos.
+
+DFD - Documento de formalização da Demanda Nº 0896311 / 2026 - PRESI/DG/STI/CSCOR/SDBD
+
+Levantamento histórico da atividade laboral extraordinária e culturas que se utilizaram desta modalidade e a gratidão de quem precisa do esforço empreendido pelo colaborador, onde melhor termo para essa situação é "Galardão" (ou Galardoar), porém a equipe técnica optou por utilizar o termo "Láurea" em razão ser a expressão intermediária.
+
+Historicamente, essa palavra carrega o peso exato de uma recompensa solene, dada a alguém em reconhecimento ao seu mérito, dedicação extrema e valor moral ou altruísta. Não se trata de um pagamento mecânico ou comercial (como um salário), mas sim de uma honra materializada em forma de prêmio, presente ou distinção.
+ 
+Outras Excelentes Alternativas (Conforme o Contexto)
+
+Laureia (ou Láurea): Termo histórico que remete à coroa de louros da Antiguidade. Indica o reconhecimento público e a exaltação do mérito e da dedicação de alguém por um feito nobre.
+
+Comenda: Historicamente, uma distinção dada a pessoas que prestaram serviços relevantes e altruístas à sociedade ou a uma causa beneficente.
+
+Dádiva Meritória: O termo "dádiva" reforça o ato de doar por pura gratidão e boa vontade, enquanto "meritória" valida o esforço, o suor e a dedicação de quem a recebe.
+
+Preito de Gratidão: Significa uma homenagem formal, um tributo ou uma manifestação de profundo respeito e agradecimento pelo valor pessoal demonstrado.
+
+<\0002352-77.2025.6.01.8000>
 
 ---
 
-<>
-<\>
+<0004704-18.2015.6.24.8000>
+
+### Estudos e Planejamento dos serviços extraordinários nas eleições de 2016
+
+Memorando-Circular N. 5/ASPLAN/DG (0028408)
+
+Da: Presidência do Grupo Gestor da Esüatégia
+Para: Diretotia-Geral
+Rio Branco-AC, 19 de junho de 2015
+
+Assunto: Plano Estratégico 201 5-2020 Elaboração e execução de Planos de Ação ou Planos de Projetos pdorizados para 2015
+e 2016
+
+Senhor Diretor-Geral,
+
+A Resoção TRE-AC n. 695/2015, publicada no DJE no dia 26/5/2015, aprovou o Plano Estratégico 2015-2020. 
+
+Em atenção ao item 3 da ata da I' Reunião de Análise da Estratégia 201 5(anexa), realizada pelo Grupo Gestor da Estratégia, seguem, para conhecimento e pro'üdências, as iniciativas estratégicas 2015 e 2016, que estão sob responsabilidade dessa Diretora:
+
+Iniciativa:
+
+* Item 4: Melhoramento do processo de gestão de serviço extraordinário, com a implantação de sistema informatizado para controle de execução e frequência dos servidores.
+
+Informação Nº 128 - PRESI/DG/ASPLAN
+
+Trata-se de procedimento apresentado ao Escritório Corporativo de Projetos pelo Gabinete da Diretoria Geral no sentido de Melhorar a Gestão do Servido Extraordinário no âmbito deste Tribunal, projeto estratégico priorizado para o exercício de 2015.
+
+1. DA ANÁLISE TÉCNICA
+
+A análise técnica do Escritório Corporativo de Projetos, nesse ponto, constitui-se na avaliação básica de três itens: 
+
+I) adequação do projeto ao Plano Estratégico 2015/2020;
+
+II) adequação do projeto à Metodologia de Gestão de Projetos, e
+
+III) respectivo registro no sistema de gerenciamento (PadLog).
+
+I. Da adequação do projeto com o Plano Estratégico 2015/2020
+
+O Planejamento Estratégico é uma atividade que, através do ambiente de uma organização, cria a consciência de suas oportunidades e ameaças para o cumprimento de sua missão e visão de futuro.
+
+Nessa visão, a estratégia traçada pela administração revelará os caminhos, os cursos e os programas de ação que devem ser perseguidos para alcançar os objetivos ou resultados institucionais.
+
+O projeto em tela foi previsto no Plano Estratégico 2015-2020 e priorizado para o exercício de 2015 e impacta diretamente nos seguintes objetivos:
+
+Aperfeiçoamento da gestão de custos;
+Melhoria da infraestrutura e governança de TIC.
+
+II. Da adequação do projeto à metodologia de gestão
+
+O plano geral contempla todos os itens previstos na metodologia de gestão de projetos adotada por esse Tribunal Regional, com exceção do termo de abertura que, por se tratar de projeto estratégico, dispensa essa fase, pois fora discutido, analisado e aprovado por ocasião da elaboração do Plano Estratégico deste TRE.
+
+Com relação a comunicação, é importante que o gerente do projeto viabilize o envolvimento de todas as áreas impactadas (item 5.1) e coordene a implementação de todas as fases do projeto, à medida que forem se desenvolvendo.
+
+III. Registro do projeto em sistema de gerenciamento
+
+Atualmente o TRE-AC adota o sistema Padlog como ferramenta de gerenciamento de seus projetos.
+
+Assim, para viabilizar a execução e gestão do projeto, o gerente providenciará o lançamento das atividades no aludido sistema de acompanhamento, após a aprovação pelas respectivas unidades impactadas.
+
+2. CONCLUSÕES E PROVIDÊNCIAS
+
+Diante do exposto, esse Escritório Corporativo de Projeto opina pela:
+
+Aprovação do PGP ora analisado;
+Inserção do cronograma detalhado do cronograma do projeto no sistema Padlog, pelo gerente do projeto, de modo a facilitar a gestão e execução das atividades nele previstas;   
+Atenção especial do gerente do projeto aos riscos previstos no PGP, a fim de mitigá-los tempestivamente, caso venham ocorrer.
+
+Portaria Diretoria-Geral Nº 6/2016 PRESI/DG/GADG
+
+O Diretor Geral da Secretaria do Tribunal Regional Eleitoral do Acre, no uso das atribuições regimentais, artigos 28, V, e 79, IX, do Regimento Interno da Secretaria, o disposto no artigo 182 da Resolução TSE n. 23.218/2010 e o que consta da proposta do Plano de Gestão do Serviço Extraordinário,
+
+RESOLVE:
+
+Art. 1º. Designar os servidores Altamiro Dantas Cruz (Secretário de Administração e Orçamento), Wendelson Mendonça da Cunha (Assessor da Diretoria-Geral) e Luciane Socorro Ferreira de Medeiros (Assessora de Planejamento, Estratégia e Gestão), para, sob a presidência do primeiro, constituir Comissão Especial para apresentar estudo para melhoria da gestão do serviço extraordinário, no prazo de 30 (trinta) dias.
+
+Art. 2º. Determinar a publicação deste ato no Diário Eletrônico deste Tribunal.
+
+<\0004704-18.2015.6.24.8000>
 
 ---
 
